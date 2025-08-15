@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hogwarts Mode (Dark) – Default */
+.hogwarts {
+  @apply bg-gray-900 text-white;
+}
+
+.hogwarts main {
+  @apply text-gray-100;
+}
+
+.hogwarts .btn-primary {
+  @apply bg-indigo-600 hover:bg-indigo-700 text-white;
+}
+
+/* Muggle Mode (Light) */
+.muggle {
+  @apply bg-white text-gray-900;
+}
+
+.muggle main {
+  @apply text-gray-800;
+}
+
+.muggle .btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white;
+}
+
+.muggle nav {
+  @apply bg-gray-100 border-gray-300;
+}
+
+.muggle .card {
+  @apply bg-gray-50 border border-gray-200 shadow-sm;
+}
+
+.muggle input, .muggle textarea, .muggle select {
+  @apply border-gray-400 focus:border-blue-500 bg-white;
+}

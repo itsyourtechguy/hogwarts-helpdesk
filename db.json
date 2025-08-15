@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "harry.potter",
+      "password": "expelliarmus"
+    },
+    {
+      "id": "2",
+      "username": "hermione.granger",
+      "password": "leviosa"
+    },
+    {
+      "id": "c3e1",
+      "username": "ankit.sharma",
+      "password": "Ankit1996!"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "1",
+      "type": "Troll in the bathroom",
+      "location": "First floor, girls' bathroom",
+      "description": "There's a huge troll smashing things!",
+      "priority": "critical",
+      "status": "mysteriously vanished"
+    },
+    {
+      "id": "2",
+      "type": "Ghosts causing chaos",
+      "location": "Great Hall",
+      "description": "Peeves is throwing food everywhere again.",
+      "priority": "medium",
+      "status": "new"
+    },
+    {
+      "id": "c9e0",
+      "type": "Moving staircases are too aggressive",
+      "location": "2nd floor",
+      "description": "yes, snape was involved",
+      "priority": "critical",
+      "status": "in progress",
+      "createdAt": "2025-08-13T23:11:48.126Z"
+    },
+    {
+      "id": "70e0",
+      "type": "Ghosts causing chaos",
+      "location": "1st floor",
+      "description": "Sir Nicolas is here again.",
+      "priority": "medium",
+      "status": "in progress",
+      "createdAt": "2025-08-14T22:23:30.275Z"
+    },
+    {
+      "id": "610b",
+      "type": "Moving staircases are too aggressive",
+      "location": "4th floor",
+      "description": "Snape is moving the stairs",
+      "priority": "critical",
+      "status": "new",
+      "createdAt": "2025-08-14T22:44:07.334Z"
+    }
+  ]
+}
