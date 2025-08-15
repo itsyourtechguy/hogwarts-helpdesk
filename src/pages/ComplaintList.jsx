@@ -58,7 +58,7 @@ const ComplaintList = () => {
 
   return (
     <div
-      className={`min-h-screen transition-colors duration-300 ${
+      className={`transition-colors duration-300 ${
         theme === 'hogwarts' ? 'bg-gray-900 text-white' : 'bg-white text-gray-900'
       }`}
     >
