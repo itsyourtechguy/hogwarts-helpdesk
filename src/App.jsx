@@ -20,8 +20,8 @@ function App() {
       <div
         className={`flex flex-col min-h-screen transition-colors duration-300 ${
           theme === "hogwarts"
-            ? "bg-gray-900 text-white"
-            : "bg-white text-gray-900"
+            ? "hogwarts"
+            : "muggle"
         }`}
       >
         <Navbar />

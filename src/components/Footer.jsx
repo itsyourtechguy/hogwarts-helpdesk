@@ -7,8 +7,8 @@ const Footer = () => {
     <footer
       className={`py-6 mt-12 border-t transition-colors duration-300
         ${theme === 'hogwarts'
-          ? 'bg-gray-900 border-gray-700 text-gray-400'
-          : 'bg-white border-gray-200 text-gray-600'
+          ? 'border-gray-700 hogwarts'
+          : 'border-gray-200 muggle'
         }`}
     >
       <div className="container mx-auto px-4 text-center">

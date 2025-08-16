@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { useEffect } from 'react';
 import { quotes } from '../data/quotes';
 import { useAuth } from '../context/AuthContext';
 
@@ -7,20 +6,8 @@ const Home = () => {
   const { isLoggedIn } = useAuth();
   const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
 
-  // scroll fade-in effect
-  useEffect(() => {
-    const handleScroll = () => {
-      const welcomeEl = document.querySelector('.welcome');
-      const scrollY = window.scrollY;
-      welcomeEl.style.opacity = 1 - scrollY / 300;
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   return (
-    <div className="welcome flex flex-col items-center justify-center text-center px-6 transition-opacity duration-700">
+    <div className="flex flex-col items-center justify-center text-center px-6 transition-opacity duration-700">
       {/* Main Title */}
       <div className="max-w-3xl mx-auto">
         <h1 className="text-5xl sm:text-6xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 text-transparent bg-clip-text animate-pulse">

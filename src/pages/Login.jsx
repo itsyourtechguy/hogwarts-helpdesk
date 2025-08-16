@@ -12,7 +12,7 @@ const Login = () => {
   const { theme } = useTheme();
 
   return (
-    <div className={`flex transition-colors duration-300 ${theme === 'hogwarts' ? 'bg-gray-900 text-white' : 'bg-white text-gray-900'}`}>
+    <div className={`flex transition-colors duration-300 ${theme === 'hogwarts' ? 'hogwarts' : 'muggle'}`}>
       {/* Form */}
       <div className="w-full md:w-1/2 flex items-center justify-center p-8">
         <div className="max-w-md w-full">

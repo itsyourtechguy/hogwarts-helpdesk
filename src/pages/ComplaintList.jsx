@@ -59,7 +59,7 @@ const ComplaintList = () => {
   return (
     <div
       className={`transition-colors duration-300 ${
-        theme === 'hogwarts' ? 'bg-gray-900 text-white' : 'bg-white text-gray-900'
+        theme === 'hogwarts' ? 'hogwarts' : 'muggle'
       }`}
     >
       <div className="container mx-auto px-4 py-8">

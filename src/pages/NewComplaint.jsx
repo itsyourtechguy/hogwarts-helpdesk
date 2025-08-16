@@ -73,7 +73,7 @@ const NewComplaint = () => {
 
   if (!isLoggedIn) {
     return (
-      <div className={`flex items-center justify-center ${theme === 'hogwarts' ? 'bg-gray-900 text-white' : 'bg-white text-gray-900'}`}>
+      <div className={`flex items-center justify-center ${theme === 'hogwarts' ? 'hogwarts' : 'muggle'}`}>
         <div className="text-center">
           <h2 className="text-2xl font-bold mb-4">🔐 You Must Be Enchanted to Enter</h2>
           <p className={`${theme === 'hogwarts' ? 'text-gray-300' : 'text-gray-700'} mb-6`}>
@@ -91,7 +91,7 @@ const NewComplaint = () => {
   }
 
   return (
-    <div className={`transition-colors duration-300 ${theme === 'hogwarts' ? 'bg-gray-900 text-white' : 'bg-white text-gray-900'}`}>
+    <div className={`transition-colors duration-300 ${theme === 'hogwarts' ? 'hogwarts' : 'muggle'}`}>
       <div className="container mx-auto px-4 py-8 max-w-2xl">
         <h1 className="text-3xl font-bold mb-2 text-center">🪄 Report a Magical Mishap</h1>
         <p className={`text-center mb-8 ${theme === 'hogwarts' ? 'text-gray-400' : 'text-gray-600'}`}>
